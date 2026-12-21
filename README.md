@@ -1,5 +1,7 @@
 # Eigenheim Invest – Berlin Real Estate Market MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-magicseo-eigenheim-mcp-e239bb75/badge.svg)](https://www.tensorblock.co/mcp/servers/github-magicseo-eigenheim-mcp-e239bb75)
+
 > **TL;DR** – A free, public, read-only MCP server with live Berlin property prices (€/m² for apartments and houses across all 97 Berlin localities), rental yields, 2026 standard land values (Bodenrichtwerte), population forecast 2040, official notary transaction data and current listings from Eigenheim Invest.
 >
 > - **Endpoint:** `https://eigenheim-invest.de/mcp/` (Streamable HTTP)
